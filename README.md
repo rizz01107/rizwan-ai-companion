@@ -132,9 +132,23 @@ pip install -r requirements.txt
 ```
 ---
 
+### 4. Create your local env file (recommended)
+```bash
+cp .env.example .env
+```
+On Windows PowerShell:
+```powershell
+Copy-Item .env.example .env
+```
+Then open `.env` and replace placeholder values with your own keys.
+
+> Security note: Never commit `.env` to GitHub.
+---
+
 ## 🔑 Environment Variables
 
-To run this project, you will need to create a `.env` file in the root directory and add the following variables:
+This repository includes `.env.example` as a safe template.  
+Create a local `.env` file and add the following variables:
 
 | Variable | Description |
 | :--- | :--- |
